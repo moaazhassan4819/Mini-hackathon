@@ -1,0 +1,609 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: poppins;
+}
+
+.header .head{
+    background-color: #2D2D2D;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.header .head .logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    cursor: pointer;
+    gap: 20px;
+}
+
+.header .head .logo h3{
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    color: white;
+}
+
+.header .head .nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    gap: 80px;
+    padding: 8px;
+}
+
+.header .head .nav ul li a{
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 18px;
+    color: white;
+}
+
+.header .head .nav ul li a:hover{
+    color:dodgerblue ;
+    text-decoration: underline;
+    transition: all 0.5s ease-in-out;
+}
+
+.header .head .sign-btn button{
+    padding: 15px 30px;
+    border: none;
+    background-color: #2D2D2D;
+    color: #AC6CFF;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.header .head .sign-btn button:hover{
+    color: white;
+    background-color: #AC6CFF;
+    border-radius: 8px;
+}
+
+/* ======================================================================================= */
+
+.section1{
+    height: 700px;
+    padding: 40px 100px;
+    background-color: #2D2D2D;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section1 .section1-text{
+    width: 800px;
+    height: 450px;
+}
+
+.section1 .section1-text h1{
+    font-weight: 700;
+    font-size: 58px;
+    letter-spacing: -2.5%;
+    line-height: 70px;
+}
+
+.section1 .section1-text h1 span{
+    color: #AC6CFF;
+}
+
+.section1 .section1-text p{
+    font-weight: 400;
+    font-size: 20px;
+    padding-top: 40px;
+    line-height: 30px;
+}
+
+.section1 .section1-text .btn-start{
+    margin: 40px 350px 0px 0px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.section1 .section1-text .btn-start button{
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    color: #EADAFF;
+    background-color: #AC6CFF;
+    border: none;
+    outline: none;
+    padding: 25px 50px;
+}
+
+.section1 .section1-text .btn-start button:hover{
+    color: #AC6CFF;
+    background-color: #EADAFF;
+}
+
+.section1 .section1-img{
+    overflow: hidden;
+}
+
+.section1 .section1-img img{
+    object-fit: cover;
+    margin: 0;
+}
+
+/* ======================================================================================= */
+
+.section2{
+    background-color: rgba(172, 108, 255, 1);
+    text-align: center;
+    padding: 50px 100px;
+}
+
+.section2 h3{
+    color: rgba(248, 249, 255, 1);
+    padding-bottom: 50px;
+    font-weight: 600;
+    font-size: 24px;
+}
+
+.section2 .apps{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* ======================================================================================= */
+
+.section3{
+    background-color: rgba(47, 28, 72, 1);
+    color: rgba(248, 249, 255, 1);
+    text-align: center;
+    padding: 100px;
+}
+
+.section3 h2{
+    font-weight: 600;
+    font-size: 32px;    
+    letter-spacing: -1%;
+}
+
+.section3 p{
+    font-weight: 500;
+    font-size: 20px;
+    padding-top: 20px;
+}
+
+.section3 .section3-cards{
+    padding-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.section3 .section3-cards .card{
+    width: 250px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(172, 108, 255, 1);
+    border-radius: 20px;
+}
+
+/* ==================================================================== */
+
+.section4{
+    background-color: rgba(45, 45, 45, 1);
+    padding: 80px 100px;
+    color: rgba(248, 249, 255, 1);
+}
+
+.section4 .part1 h2{
+    font-weight: 600;
+    font-size: 40px;
+}
+
+.section4 .part1 .choose{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding-right: 900px;
+}
+
+.section4 .part1 .choose img{
+    height: 4px;
+}
+
+.section4 .part1 .part1-content{
+    padding-top: 90px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.section4 .part1 .part1-content .part1text{
+    padding: 0px 150px 0px 200px;
+}
+
+.section4 .part1 .part1-content .part1text h1{
+    font-weight: 700;
+    font-size: 48px;
+    letter-spacing: -2%;
+}
+
+.section4 .part1 .part1-content .part1text p{
+    font-weight: 400;
+    font-size: 24px;
+    padding-top: 30px;
+    padding-bottom: 70px;
+}
+
+.section4 .part1 .part1-content .part1text .learn button{
+    padding: 20px 40px;
+    font-weight: 600;
+    font-size: 16px;
+    border-radius: 15px;
+    background-color: rgba(172, 108, 255, 1);
+    color: rgba(248, 249, 255, 1);
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.section4 .part1 .part1-content .part2text{
+    padding-right: 380px;
+}
+
+.section4 .part1 .part1-content .part2text h1{
+    font-weight: 700;
+    font-size: 48px;
+    letter-spacing: -2%;
+}
+
+.section4 .part1 .part1-content .part2text p{
+    font-weight: 400;
+    font-size: 24px;
+    padding-top: 30px;
+    padding-bottom: 70px;
+}
+
+.section4 .part1 .part1-content .part2text .learn button{
+    padding: 20px 40px;
+    font-weight: 600;
+    font-size: 16px;
+    border-radius: 15px;
+    background-color: rgba(172, 108, 255, 1);
+    color: rgba(248, 249, 255, 1);
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.section4 .part1 .part1-content .part2text .learn button:hover{
+    border: 3px solid #AC6CFF;
+    background-color: rgba(47, 28, 72, 1);
+    color: #AC6CFF;
+}
+
+.section4 .part1 .part1-content .part1text .learn button:hover{
+    border: 3px solid #AC6CFF;
+    background-color: rgba(47, 28, 72, 1);
+    color: #AC6CFF;
+}
+
+/* ==================================================================== */
+
+.section5{
+    background-color: rgba(43, 32, 56, 1);
+    padding-top: 75px;
+}
+
+.section5 h2{
+    text-align: center;
+    font-weight: 600;
+    font-size: 32px;
+    letter-spacing: -1%;
+    color: rgba(248, 249, 255, 1);
+}
+
+.section5 .boxes{
+    display: flex;
+    justify-content: space-between;
+    padding: 70px 350px;
+}
+
+.section5 .boxes .box{
+    text-align: center;
+}
+
+.section5 .boxes .box h2{
+    font-weight: 600;
+    font-size: 32px;
+    letter-spacing: -1%;
+}
+
+.section5 .boxes .box p{
+    color: rgba(248, 249, 255, 1);
+    font-weight: 400;
+    font-size: 20px;
+}
+
+/* ============================================================================== */
+
+.section6{
+    background-color: rgba(44, 46, 51, 1);
+    color: rgba(248, 249, 255, 1);
+    padding-bottom: 110px;
+}
+
+.section6 h2{
+    padding-top: 100px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 32px;
+    letter-spacing: -1%;
+}
+
+.section6 .sarah{
+    text-align: center;
+    margin: 50px 290px;
+    background-color: rgba(172, 108, 255, 1);
+    color: rgba(255, 255, 255, 1);
+    border-radius: 30px;
+}
+
+.section6 .sarah img{
+    padding-top: 34px;
+}
+
+.section6 .sarah p{
+    padding: 15px 180px 40px 180px;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.section6 .sarah .bold{
+    font-weight: 700;
+    font-size: 20px;
+}
+
+/* ======================================================================================== */
+
+.section7{
+    background-color: rgba(172, 108, 255, 1);
+    color: rgba(248, 249, 255, 1);
+    padding-bottom: 150px;
+}
+
+.section7 h2{
+    font-weight: 600;
+    font-size: 32px;
+    letter-spacing: -1%;
+    padding-top: 50px;
+    text-align: center;
+}
+
+.section7 p{
+    font-weight: 400;
+    font-size: 20px;
+    padding-top: 20px;
+    text-align: center;
+
+}
+
+.section7 .cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 50px 250px 0px 250px;
+}
+
+.section7 .cards .card{
+    background-color: rgba(47, 28, 72, 1);
+    padding: 20px;
+    padding-bottom: 35px;
+    border-radius: 30px;
+}
+
+.section7 .cards .card h3{
+    font-weight: 600;
+    font-size: 24px;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.section7 .cards .card h2{
+    font-weight: 600;
+    font-size: 40px;
+    padding-top: 10px;
+    color: rgba(172, 108, 255, 1);
+}
+
+.section7 .cards .card ul{
+    font-weight: 400;
+    font-size: 16px;
+    padding: 20px 18px 45px 18px;
+}
+
+.section7 .cards .card .book{
+    text-align: center;
+}
+
+.section7 .cards .card .book button{
+    padding: 12px 22px;
+    border-radius: 18px;
+    border: none;
+    outline: none;
+    background-color: rgba(172, 108, 255, 1);
+    color: rgba(248, 249, 255, 1);
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    border: 3px solid transparent;
+    transition: all 0.4s ease-in-out;
+    gap: 50px;
+}
+
+.section7 .cards .card .book button:hover{
+    border: 3px solid #AC6CFF;
+    background-color: rgba(47, 28, 72, 1);
+    color: #AC6CFF;
+}
+
+/* ============================================================================================= */
+
+.section8{
+    background-color: rgba(47, 28, 72, 1);
+    color: rgba(255, 255, 255, 1);
+    padding: 130px 100px 35px  100px;
+}
+
+.section8 .section8-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section8 .section8-flex h1{
+    font-weight: 600;
+    font-size: 40px;
+    letter-spacing: -2%;
+}
+
+.section8 .section8-flex button{
+    font-weight: 600;
+    font-size: 16px;
+    background-color: #AC6CFF;
+    color: #EADAFF;
+    border: none;
+    outline: none;
+    padding: 20px 40px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: all 0.4s ease-in-out;
+}
+
+.section8 .section8-flex button:hover{
+    border: 3px solid #AC6CFF;
+    background-color: rgba(47, 28, 72, 1);
+    color: #AC6CFF;
+}
+
+
+.section8 h3{
+    font-weight: 500;
+    font-size: 20px;
+    padding-top: 55px;
+}
+
+/* ======================================================================================== */
+
+.footer{
+    background-color: rgba(44, 46, 51, 1);
+    color: rgba(255, 255, 255, 1);
+    padding: 60px 100px 40px 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer .para{
+    width: 520px;   
+    padding: 10px;
+}
+
+.footer .para .logo{
+    display: flex;
+    cursor: pointer;
+    gap: 30px;
+}
+
+.footer .para .logo h2{
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 100%;
+}
+
+.footer .para p{
+    padding-top: 45px;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.footer .links{
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+}
+
+.footer .service{
+    width: 200px;
+}
+
+.footer .service h2{
+    color: rgba(172, 108, 255, 1);
+    font-weight: 600;
+    font-size: 24px;
+    padding-bottom: 40px;
+}
+
+.footer .service ul li{
+    list-style: none;
+}
+
+.footer .service ul li a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 40px;
+}
+
+.footer .service ul li a:hover{
+    color: #AC6CFF  ;
+}
+
+
+.footer .links .gap .service{
+    width: 350px;
+}
+
+.footer .links .gap .service .location{
+   display: flex;
+   align-items: center;
+   padding-bottom: 18px ;
+   height: 100%;
+   gap: 30px;
+   cursor: pointer;
+}  
+
+.footer .links .gap .service .location p{
+    font-weight: 500;
+    font-size: 16px;
+}
+
+footer{
+    background-color: rgba(44, 46, 51, 1);
+    color: white;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+footer .term{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    font-weight: 500;
+    font-size: 20px;
+}
